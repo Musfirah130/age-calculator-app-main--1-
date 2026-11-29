@@ -1,88 +1,105 @@
-body{
+body {
     display: flex;
-    background-color: rgb(234, 242, 248);
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    background-color: rgb(234, 242, 248);
+    padding: 1rem;
 }
 
-
-#main_card{
+#main_card {
     background-color: white;
     width: 100%;
     max-width: 600px;
-    margin-top: 70px;
     padding: 1rem;
-    border-radius: 10%;
+    border-radius: 20px;
 }
 
-#inputdiv{
+#inputdiv {
     display: flex;
     gap: 2rem;
-    margin-left: 5rem;
+    justify-content: center;
     margin-top: 20px;
 }
-input{
+
+input {
     padding: 0.7rem;
     border: 1px solid gray;
     border-radius: 0.3rem;
+    width: 100%;
     max-width: 6rem;
 }
-label{
+
+label {
     font-family: monospace;
     font-size: x-large;
 }
-input:focus{
+
+input:focus {
     color: gray;
     border: 1px solid black;
     outline: none;
-
 }
-#mainoutput{
+
+#mainoutput {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     margin-top: 3rem;
 }
-h1{
+
+h1 {
     font-family: monospace;
     text-align: center;
 }
 
-    
+#outputyears,
+#outputmonths,
+#outputdays {
+    color: #854dff;
+}
 
-#outputyears{
-    color: #854dff;
-}
-#outputmonths{
-    color: #854dff;
-}
-#outputdays{
-    color: #854dff;
-}
-#outputdiv{
+#outputdiv {
     font-size: 2rem;
     font-family: monospace;
     font-style: italic;
-    font-weight: 5rem;
     margin-bottom: 50px;
-    margin-left: 5rem;
 }
-#result{
+
+#result {
     margin-top: 1rem;
 }
 
-@media(max-width: 480px){
-    #maincard{
+/* Mobile */
+@media (max-width: 600px) {
+    #main_card {
         padding: 1rem;
     }
-    #inputdiv{
+
+    #inputdiv {
         gap: 1rem;
     }
-    input{
-        max-width: 4rem;
+
+    label {
+        font-size: 1rem;
     }
-    body{
-       padding: 1rem;
-       
+
+    input {
+        max-width: 5rem;
+    }
+
+    #mainoutput {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #outputdiv {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    #result {
+        width: 120px;
+        height: auto;
     }
 }
