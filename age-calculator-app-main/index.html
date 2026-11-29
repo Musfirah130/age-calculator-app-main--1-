@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+ 
+  <link rel="stylesheet" href="age.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
@@ -16,22 +18,44 @@
 </head>
 <body>
 
-  Day
-  DD
+    <!--card-->
+  <div id="main_card">  
+    <h1>Age Calculator</h1>
+    <!--input div-->
+      <div id="inputdiv">
+        <div class="labels">
+         <label>DAY</label>
+         <br> 
+         <br>  
+         <input  id="day" type="number" placeholder="DD" min="1" max="31">
+          </div>
 
-  Month
-  MM
+        <div class="labels">
+         <label>MONTH</label> 
+         <br> 
+         <br> 
+         <input id="month"  type="number" placeholder="MM"  min="1" max="12">
+          </div>
 
-  Year
-  YYYY
+          <div class="labels">
+         <label>YEAR</label> 
+         <br>  
+         <br>
+         <input  id="year" type="number" placeholder="YYYY"  min="1930" max="2026">
+          </div>
+      </div>
 
-  -- years
-  -- months
-  -- days
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+    
+      <div id="mainoutput">
+        <!--output div-->
+        <div id="outputdiv">
+           <h2><span id="outputyears">--</span> years</h2>
+            <h2><span id="outputmonths">--</span> months</h2>
+            <h2><span id="outputdays">--</span> days</h2>
+        </div>
+         <img id="result"     src="./design/image_9a5d36ba (1).jpg" width="170px" height="120px">
+      </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
