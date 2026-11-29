@@ -3,6 +3,7 @@ body{
     background-color: rgb(234, 242, 248);
     justify-content: center;
     align-items: center;
+    min-height: 100vh;
 }
 
 
