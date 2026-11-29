@@ -9,6 +9,7 @@ body{
 
 #main_card{
     background-color: white;
+    width: 100%;
     max-width: 600px;
     margin-top: 70px;
     padding: 1rem;
@@ -68,4 +69,20 @@ h1{
 }
 #result{
     margin-top: 1rem;
+}
+
+@media(max-width: 480px){
+    #maincard{
+        padding: 1rem;
+    }
+    #inputdiv{
+        gap: 1rem;
+    }
+    input{
+        max-width: 4rem;
+    }
+    body{
+       padding: 1rem;
+       
+    }
 }
